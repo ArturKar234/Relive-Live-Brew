@@ -1,0 +1,1516 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ReLive Kombucha — Живой чай из Екатеринбурга</title>
+  <meta name="description" content="Натуральная ферментированная комбуча с живыми пробиотиками. Без пастеризации и консервантов. 100% натуральный состав.">
+  <link rel="icon" type="image/x-icon" href="assets/favicon.png">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+  <script src="https://api-maps.yandex.ru/2.1/?apikey=ваш_ключ&lang=ru_RU" type="text/javascript"></script>
+</head>
+<body>
+
+  <!-- ==================== НАВИГАЦИЯ ==================== -->
+  <nav class="navbar" id="navbar">
+    <div class="container navbar-container">
+      <a href="#" class="logo">
+        <span class="logo-text"><span class="logo-re">Re</span><span class="logo-live">Live</span></span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="#hero">Главная</a>
+        <a href="#products">Купить</a>
+        <a href="#about-kombucha">О комбуче</a>
+        <a href="#partners">Партнёры</a>
+        <a href="#where-buy">Где купить</a>
+        <a href="#our-story">Наша история</a>
+        <a href="#contacts">Контакты</a>
+        <a href="#" onclick="openCartModal(); return false;">Корзина (<span id="navCartCount">0</span>)</a>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Меню">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ==================== HERO ==================== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="blob blob-3"></div>
+    </div>
+
+    <div class="container hero-content">
+      <div class="hero-text">
+        <h1 class="hero-title animate-fade-in-up">
+          <span class="hero-subtitle-text">КОМБУЧА RELIVE</span>
+          <span class="gradient-text">ЭТО НЕ ПРОСТО НАПИТОК,<br>ЭТО ОБРАЗ ЖИЗНИ</span>
+        </h1>
+        <p class="hero-tagline animate-fade-in-up delay-1">
+          Откройте для себя все вкусы от классических до экспериментальных
+        </p>
+        <div class="hero-buttons animate-fade-in-up delay-2">
+          <button class="btn btn-primary btn-lg" onclick="scrollToSection('products')">
+            Выбрать вкус
+            <span class="btn-arrow">→</span>
+          </button>
+          <button class="btn btn-outline btn-lg" onclick="scrollToSection('where-buy')">
+            Где купить
+          </button>
+        </div>
+      </div>
+
+      <div class="hero-visual animate-fade-in-right">
+        <div class="hero-bottle-wrapper">
+          <div class="hero-glow"></div>
+          <img src="assets/ReLive (2).png" alt="ReLive Kombucha" class="hero-bottle">
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <span>Узнать больше</span>
+      <div class="scroll-arrow">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+          <path d="M12 5V19M12 19L5 12M12 19L19 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== БЕГУЩАЯ СТРОКА ==================== -->
+  <div class="marquee">
+    <div class="marquee-content">
+      <span>ЧИСТЫЙ НАТУРАЛЬНЫЙ СОСТАВ</span>
+      <span class="marquee-dot">●</span>
+      <span>НАСТОЯЩИЙ ЖИВОЙ ПРОДУКТ</span>
+      <span class="marquee-dot">●</span>
+      <span>ИСКЛЮЧИТЕЛЬНО ВЫСОКОЕ КАЧЕСТВО</span>
+      <span class="marquee-dot">●</span>
+      <span>ЧИСТЫЙ НАТУРАЛЬНЫЙ СОСТАВ</span>
+      <span class="marquee-dot">●</span>
+      <span>НАСТОЯЩИЙ ЖИВОЙ ПРОДУКТ</span>
+      <span class="marquee-dot">●</span>
+      <span>ИСКЛЮЧИТЕЛЬНО ВЫСОКОЕ КАЧЕСТВО</span>
+      <span class="marquee-dot">●</span>
+    </div>
+  </div>
+
+  <!-- ==================== ПРОДУКЦИЯ ==================== -->
+  <section class="products" id="products">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Наша продукция</span>
+        <h2 class="section-title">Все <span class="gradient-text">вкусы</span></h2>
+        <p class="section-subtitle">От классических до экспериментальных</p>
+      </div>
+
+      <div class="products-filter">
+        <button class="filter-btn active" data-filter="all">Все</button>
+        <button class="filter-btn" data-filter="berries">Berries &amp; Flowers</button>
+        <button class="filter-btn" data-filter="tropical">Tropical &amp; Fresh</button>
+        <button class="filter-btn" data-filter="speciality">Speciality &amp; Pure</button>
+        <button class="filter-btn" data-filter="spicy">Spicy &amp; Hot</button>
+        <button class="filter-btn" data-filter="coldbrew">Speciality Cold-Brew</button>
+        <button class="filter-btn" data-filter="dryhop">Speciality Dry Hop</button>
+        <button class="filter-btn" data-filter="brut">LIMITED BRUT</button>
+        <button class="filter-btn" data-filter="sets">SETS</button>
+      </div>
+
+      <div class="products-grid">
+
+        <!-- ===== Berries & Flowers ===== -->
+        <div class="product-card" data-category="berries" data-aos="fade-up">
+          <div class="product-image">
+            <img src="assets/products/Forever Ivan.png" alt="Forever Ivan 2" loading="lazy">
+            <div class="product-badge">Хит</div>
+          </div>
+          <div class="product-info">
+            <h3>Forever Ivan 2</h3>
+            <p class="product-desc">Смородина + Ревень + Иван-чай</p>
+            <div class="product-price">250₽</div>
+            <button class="cart-btn">Добавить в корзину</button>
+            <div class="product-tags">
+              <span class="tag">ягодный</span>
+              <span class="tag">травяной</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="berries" data-aos="fade-up" data-aos-delay="50">
+          <div class="product-image">
+            <img src="assets/products/Oolong island.png" alt="Oolong Island" loading="lazy">
+          </div>
+          <div class="product-info">
+            <h3>Oolong Island</h3>
+            <p class="product-desc">Клубника + Базилик</p>
+            <div class="product-price">250₽</div>
+            <button class="cart-btn">Добавить в корзину</button>
+            <div class="product-tags">
+              <span class="tag">ягодный</span>
+              <span class="tag">пряный</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="berries" data-aos="fade-up" data-aos-delay="100">
+          <div class="product-image">
+            <img src="assets/products/Lady In Red.png" alt="Lady In Red" loading="lazy">
+          </div>
+          <div class="product-info">
+            <h3>Lady In Red</h3>
+            <p class="product-desc">Вишня + Гибискус + Ройбуш</p>
+            <div class="product-price">250₽</div>
+            <button class="cart-btn">Добавить в корзину</button>
+            <div class="product-tags">
+              <span class="tag">вишнёвый</span>
+              <span class="tag">цветочный</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="berries" data-aos="fade-up" data-aos-delay="150">
+          <div class="product-image">
+            <img src="assets/products/Fall In Lavender.png" alt="Fall In Lavender" loading="lazy">
+            <div class="product-badge">Популярный</div>
+          </div>
+          <div class="product-info">
+            <h3>Fall In Lavender</h3>
+            <p class="product-desc">Лаванда + Ежевика + Анчан</p>
+            <div class="product-price">250₽</div>
+            <button class="cart-btn">Добавить в корзину</button>
+            <div class="product-tags">
+              <span class="tag">лавандовый</span>
+              <span class="tag">цветочный</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== Speciality & Pure ===== -->
+        <div class="product-card" data-category="speciality" data-aos="fade-up" data-aos-delay="200">
+          <div class="product-image">
+            <img src="assets/products/KillBerry.png" alt="Kill Bilberry" loading="lazy">
+          </div>
+          <div class="product-info">
+            <h3>Kill Bilberry</h3>
+            <p class="product-desc">На шу пуэре</p>
+            <div class="product-price">250₽</div>
+            <button class="cart-btn">Добавить в корзину</button>
+            <div class="product-tags">
+              <span class="tag">пуэр</span>
+              <span class="tag">классика</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="speciality" data-aos="fade-up" data-aos-delay="250">
+          <div class="product-image">
+            <img src="assets/products/Every Thyme.png" alt="Every Thyme" loading="lazy">
+          </div>
+          <div class="product-info">
+            <h3>Every Thyme</h3>
+            <p class="product-desc">На шен пуэре</p>
+            <div class="product-price">250₽</div>
+            <button class="cart-btn">Добавить в корзину</button>
+            <div class="product-tags">
+              <span class="tag">пуэр</span>
+              <span class="tag">энергия</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="speciality" data-aos="fade-up" data-aos-delay="300">
+          <div class="product-image">
+            <img src="assets/products/Earl Yellow.png" alt="Earl Yellow" loading="lazy">
+          </div>
+          <div class="product-info">
+            <h3>Earl Yellow</h3>
+            <p class="product-desc">На эрл грее</p>
+            <div class="product-price">250₽</div>
+            <button class="cart-btn">Добавить в корзину</button>
+            <div class="product-tags">
+              <span class="tag">чёрный чай</span>
+              <span class="tag">бергамот</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="speciality" data-aos="fade-up" data-aos-delay="350">
+          <div class="product-image">
+            <img src="assets/products/Oh my green.png" alt="Oh my green" loading="lazy">
+          </div>
+          <div class="product-info">
+            <h3>Oh my green</h3>
+            <p class="product-desc">На бирюзовом улуне</p>
+            <div class="product-price">250₽</div>
+            <button class="cart-btn">Добавить в корзину</button>
+            <div class="product-tags">
+              <span class="tag">улун</span>
+              <span class="tag">свежесть</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="speciality" data-aos="fade-up" data-aos-delay="400">
+          <div class="product-image">
+            <img src="assets/products/Big gaba boom.png" alt="Big GaBa Boom" loading="lazy">
+          </div>
+          <div class="product-info">
+            <h3>Big GaBa Boom</h3>
+            <p class="product-desc">На габа улуне</p>
+            <div class="product-price">250₽</div>
+            <button class="cart-btn">Добавить в корзину</button>
+            <div class="product-tags">
+              <span class="tag">габа улун</span>
+              <span class="tag">релакс</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== Tropical & Fresh ===== -->
+        <div class="product-card" data-category="tropical" data-aos="fade-up" data-aos-delay="450">
+          <div class="product-image">
+            <img src="assets/products/Pineapple.png" alt="Pineapple express" loading="lazy">
+          </div>
+          <div class="product-info">
+            <h3>Pineapple express</h3>
+            <p class="product-desc">На японском чае</p>
+            <div class="product-price">250₽</div>
+            <button class="cart-btn">Добавить в корзину</button>
+            <div class="product-tags">
+              <span class="tag">ананас</span>
+              <span class="tag">тропики</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== Spicy & Hot ===== -->
+        <div class="product-card" data-category="spicy" data-aos="fade-up" data-aos-delay="500">
+          <div class="product-image">
+            <img src="assets/products/Ginger hype.png" alt="Ginger Hype" loading="lazy">
+          </div>
+          <div class="product-info">
+            <h3>Ginger Hype</h3>
+            <p class="product-desc">На чёрном чае</p>
+            <div class="product-price">250₽</div>
+            <button class="cart-btn">Добавить в корзину</button>
+            <div class="product-tags">
+              <span class="tag">имбирь</span>
+              <span class="tag">острый</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="spicy" data-aos="fade-up" data-aos-delay="550">
+          <div class="product-image">
+            <img src="assets/products/Ginger up.png" alt="Ginger Up" loading="lazy">
+          </div>
+          <div class="product-info">
+            <h3>Ginger Up</h3>
+            <p class="product-desc">На чёрном чае</p>
+            <div class="product-price">250₽</div>
+            <button class="cart-btn">Добавить в корзину</button>
+            <div class="product-tags">
+              <span class="tag">имбирь</span>
+              <span class="tag">бодрость</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== Speciality Cold-Brew ===== -->
+        <div class="product-card" data-category="coldbrew" data-aos="fade-up" data-aos-delay="600">
+          <div class="product-image">
+            <img src="assets/products/Cold Brew-tiful.png" alt="Cold Brew-tiful" loading="lazy">
+            <div class="product-badge product-badge-new">New</div>
+          </div>
+          <div class="product-info">
+            <h3>Cold Brew-tiful</h3>
+            <p class="product-desc">На cold brew кофе</p>
+            <div class="product-price">250₽</div>
+            <button class="cart-btn">Добавить в корзину</button>
+            <div class="product-tags">
+              <span class="tag">кофе</span>
+              <span class="tag">эксперимент</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== Speciality Dry Hop ===== -->
+        <div class="product-card" data-category="dryhop" data-aos="fade-up" data-aos-delay="650">
+          <div class="product-image">
+            <img src="assets/products/Hop On.png" alt="Hop On" loading="lazy">
+            <div class="product-badge product-badge-new">New</div>
+          </div>
+          <div class="product-info">
+            <h3>Hop On</h3>
+            <p class="product-desc">На габа улуне</p>
+            <div class="product-price">250₽</div>
+            <button class="cart-btn">Добавить в корзину</button>
+            <div class="product-tags">
+              <span class="tag">охмелённая</span>
+              <span class="tag">эксперимент</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== LIMITED BRUT 750ml ===== -->
+        <div class="product-card product-card-brut" data-category="brut" data-aos="fade-up" data-aos-delay="700">
+          <div class="product-image">
+            <img src="assets/products/LIVE BREW комбуча Живой БРЮТ ver.2.026 Urals Tropical.webp" alt="Urals Tropical BRUT" loading="lazy">
+            <div class="product-badge product-badge-premium">BRUT</div>
+          </div>
+          <div class="product-info">
+            <h3>Urals Tropical BRUT</h3>
+            <p class="product-desc">Манго + Банан + Ромашка (750 мл)</p>
+            <div class="product-price">599₽ <span class="old-price">750₽</span></div>
+            <button class="cart-btn">Добавить в корзину</button>
+            <div class="product-tags">
+              <span class="tag">premium</span>
+              <span class="tag">брют</span>
+            </div>
+          </div>
+        </div>
+
+
+
+        <div class="product-card product-card-brut" data-category="brut" data-aos="fade-up" data-aos-delay="850">
+          <div class="product-image">
+            <img src="assets/products/LIVE BREW комбуча Живой БРЮТ ver.2.026 Fall In Lavender.webp" alt="Fall In Lavender BRUT" loading="lazy">
+            <div class="product-badge product-badge-premium">BRUT</div>
+          </div>
+          <div class="product-info">
+            <h3>Fall In Lavender BRUT</h3>
+            <p class="product-desc">Лаванда + Ежевика + Анчан (750 мл)</p>
+            <div class="product-price">599₽ <span class="old-price">750₽</span></div>
+            <button class="cart-btn">Добавить в корзину</button>
+            <div class="product-tags">
+              <span class="tag">premium</span>
+              <span class="tag">брют</span>
+            </div>
+          </div>
+        </div>
+
+        
+
+        <div class="product-card product-card-brut" data-category="brut" data-aos="fade-up" data-aos-delay="950">
+          <div class="product-image">
+            <img src="assets/products/LIVE BREW комбуча БРЮТ ver.2.026 Pineapple Express.jpg" alt="Pineapple Express BRUT" loading="lazy">
+            <div class="product-badge product-badge-premium">BRUT</div>
+          </div>
+          <div class="product-info">
+            <h3>Pineapple Express BRUT</h3>
+            <p class="product-desc">Ананас + Лемонграсс (750 мл)</p>
+            <div class="product-price">599₽ <span class="old-price">750₽</span></div>
+            <button class="cart-btn">Добавить в корзину</button>
+            <div class="product-tags">
+              <span class="tag">premium</span>
+              <span class="tag">брют</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== SETS ===== -->
+        <div class="product-card product-card-set" data-category="sets" data-aos="fade-up" data-aos-delay="1000">
+          <div class="product-image">
+            <img src="assets/products/SET HAPPY NEW LIVE BRUT.webp" alt="SET HAPPY NEW LIVE BRUT - 6PACK-20% SALE" loading="lazy">
+            <div class="product-badge product-badge-sale">-20% SALE</div>
+          </div>
+          <div class="product-info">
+            <h3>SET "HAPPY NEW LIVE BRUT"</h3>
+            <p class="product-desc">6 бутылок любых вкусов со скидкой 20%</p>
+           <div class="product-price">2999₽ <span class="old-price">3600₽</span></div>
+            <button class="cart-btn">Добавить в корзину</button>
+            <div class="product-tags">
+              <span class="tag">набор</span>
+              <span class="tag">выгодно</span>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /.products-grid -->
+    </div><!-- /.container -->
+  </section><!-- /.products -->
+
+  <!-- ==================== О КОМБУЧЕ ==================== -->
+  <section class="about-kombucha" id="about-kombucha">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Полезная информация</span>
+        <h2 class="section-title">Что такое <span class="gradient-text">Комбуча</span></h2>
+      </div>
+
+      <div class="kombucha-grid">
+        <div class="kombucha-info" data-aos="fade-right">
+          <div class="info-block">
+            <h3>Что такое Комбуча</h3>
+            <p>Комбуча — это натуральный ферментированный напиток на основе культуры чайного гриба, который получается в результате уксуснокислого брожения чая и сахара под действием живых бактерий и дрожжей. В итоге выходит освежающий, газированный напиток с приятными кисло-сладкими нотками.</p>
+          </div>
+          <div class="info-block">
+            <h3>Чем полезна комбуча</h3>
+            <p>Комбучу ценят за высокое содержание органических кислот, пробиотиков и антиоксидантов, которые поддерживают пищеварение и общий тонус организма, насыщая его природной пользой.</p>
+            <p class="disclaimer">*Вся информация о полезных свойствах носит маркетинговый характер</p>
+          </div>
+        </div>
+
+        <div class="benefits-grid" data-aos="fade-left">
+          <div class="benefit-card">
+            <div class="benefit-icon"></div>
+            <h4>Улучшает пищеварение</h4>
+            <p>Пробиотики помогают поддерживать здоровую микрофлору кишечника</p>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-icon"></div>
+            <h4>Детоксикация организма</h4>
+            <p>Глюкуроновая кислота поддерживает работу печени и выводит токсины</p>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-icon"></div>
+            <h4>Повышение иммунитета</h4>
+            <p>Антиоксиданты и полифенолы защищают от свободных радикалов</p>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-icon"></div>
+            <h4>Повышение энергии</h4>
+            <p>Содержит небольшое количество кофеина и натуральных сахаров</p>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-icon"></div>
+            <h4>Снятие тревожности</h4>
+            <p>Оказывает положительное влияние на психическое здоровье</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="production-features" data-aos="fade-up">
+        <h3>Настоящая живая уральская комбуча Relive</h3>
+        <p class="subtitle">Придумана и произведена c любовью в Екатеринбурге</p>
+        <div class="features-list">
+          <div class="feature-item">
+            <span class="feature-check">✓</span>
+            <span>Длительная естественная ферментация</span>
+          </div>
+          <div class="feature-item">
+            <span class="feature-check">✓</span>
+            <span>Бережное и щадящее производство</span>
+          </div>
+          <div class="feature-item">
+            <span class="feature-check">✓</span>
+            <span>Отсутствие добавок и консервантов</span>
+          </div>
+          <div class="feature-item">
+            <span class="feature-check">✓</span>
+            <span>Живой продукт без пастеризации</span>
+          </div>
+          <div class="feature-item">
+            <span class="feature-check">✓</span>
+            <span>Цельнолистовой высокосортный чай</span>
+          </div>
+        </div>
+        <blockquote class="production-quote">
+          <p>«Комбуча - это не просто напиток. Это настоящий источник здоровья и энергии, который все чаще выбирают люди, стремящиеся к здоровому образу жизни»</p>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== МИНИ-ИГРА ==================== -->
+  <section class="game" id="game">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge section-badge-coral">Интерактив</span>
+        <h2 class="section-title">Вырасти свой <span class="gradient-text">SCOBY</span></h2>
+        <p class="section-subtitle">SCOBY — это живая культура бактерий и дрожжей, которая превращает чай в комбучу. Покорми его и вырасти!</p>
+      </div>
+
+      <div class="game-container">
+        <!-- ЛЕВАЯ ЧАСТЬ: БАНКА -->
+        <div class="game-jar my-jar-wrapper">
+          <div class="liquid" id="liquid"></div>
+          <img src="assets/scoby-game.png" class="scoby-item" id="scoby" alt="SCOBY">
+          <div class="scoby-face" id="scobyFace">
+            <div class="scoby-eyes">
+              <div class="scoby-eye"></div>
+              <div class="scoby-eye"></div>
+            </div>
+            <div class="scoby-mouth"></div>
+          </div>
+          <img src="assets/jar-overlay.png" class="jar-overlay" alt="Банка">
+        </div>
+
+        <!-- ПРАВАЯ ЧАСТЬ: ПАНЕЛЬ -->
+        <div class="game-panel">
+          <div class="game-stats">
+            <div class="game-stat">
+              <span class="stat-label">Рост SCOBY</span>
+              <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+                <span class="progress-text" id="progressText">0%</span>
+              </div>
+            </div>
+            <div class="game-stat">
+              <span class="stat-label">Уровень ферментации</span>
+              <div class="fermentation-level">
+                <span class="level-dot active"></span>
+                <span class="level-dot" id="level2"></span>
+                <span class="level-dot" id="level3"></span>
+                <span class="level-dot" id="level4"></span>
+                <span class="level-dot" id="level5"></span>
+              </div>
+            </div>
+          </div>
+
+          <div class="game-instructions">
+            <h4>Как играть?</h4>
+            <p>Нажимайте кнопку «Покормить», чтобы SCOBY рос. Когда он достигнет 100%, вы станете мастером комбучи!</p>
+          </div>
+
+          <button class="btn btn-game" onclick="feedScoby()">
+            <span class="btn-icon"></span>
+            ПОКОРМИТЬ SCOBY
+          </button>
+
+          <a href="secret-recipe.html" class="btn btn-secondary hidden" id="successBtn">
+            <span class="btn-icon"></span>
+            Узнать секретный рецепт!
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ПАРТНЁРЫ ==================== -->
+  <section class="partners" id="partners">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Сотрудничество</span>
+        <h2 class="section-title">Наши <span class="gradient-text">партнёры</span></h2>
+        <p class="section-subtitle">Вместе мы создаем здоровое и лучшее будущее</p>
+      </div>
+
+      <div class="partners-grid">
+        <div class="partner-card" data-aos="fade-up">
+          <div class="partner-logo">
+            <img src="assets/partners/est_pit.png" alt="Бар Опыт" loading="lazy">
+          </div>
+          <h4>Бар Опыт</h4>
+        </div>
+
+        <div class="partner-card" data-aos="fade-up" data-aos-delay="50">
+          <div class="partner-logo">
+            <img src="assets/partners/vechno_molodoi.png" alt="Бар «Вечно Молодой»" loading="lazy">
+          </div>
+          <h4>Бар «Вечно Молодой»</h4>
+        </div>
+
+        <div class="partner-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="partner-logo">
+            <img src="assets/partners/level_up.png" alt="Скалодром Level Up" loading="lazy">
+          </div>
+          <h4>Скалодром «Level Up»</h4>
+        </div>
+
+        <div class="partner-card" data-aos="fade-up" data-aos-delay="150">
+          <div class="partner-logo">
+            <img src="assets/partners/chisto_s_kaifom.png" alt="Ниндзя зал «Чисто с Кайфом»" loading="lazy">
+          </div>
+          <h4>Ниндзя зал «Чисто с Кайфом»</h4>
+        </div>
+
+        <div class="partner-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="partner-logo">
+            <img src="assets/partners/SUNKALPA.png" alt="Студии горячей йоги Sunkalpa" loading="lazy">
+          </div>
+          <h4>Студии горячей йоги «Sunkalpa»</h4>
+        </div>
+
+        <div class="partner-card" data-aos="fade-up" data-aos-delay="250">
+          <div class="partner-logo">
+            <img src="assets/partners/djadina_govyadina.png" alt="Ресторан «Жадина Говядина»" loading="lazy">
+          </div>
+          <h4>Ресторан «Жадина Говядина»</h4>
+        </div>
+
+        <div class="partner-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="partner-logo">
+            <img src="assets/partners/gorodlane.png" alt="Бистро «Горожане»" loading="lazy">
+          </div>
+          <h4>Бистро «Горожане»</h4>
+        </div>
+
+        <div class="partner-card" data-aos="fade-up" data-aos-delay="350">
+          <div class="partner-logo">
+            <img src="assets/partners/clear-barn.png" alt="Clear Barn" loading="lazy">
+          </div>
+          <h4>Clear Barn</h4>
+        </div>
+
+        <div class="partner-card" data-aos="fade-up" data-aos-delay="400">
+          <div class="partner-logo">
+            <img src="assets/partners/kray-sveta.png" alt="Край Света" loading="lazy">
+          </div>
+          <h4>Край Света</h4>
+        </div>
+
+        <div class="partner-card" data-aos="fade-up" data-aos-delay="450">
+          <div class="partner-logo">
+            <img src="assets/partners/french-baker.png" alt="Французский пекарь" loading="lazy">
+          </div>
+          <h4>Французский пекарь</h4>
+        </div>
+
+        <div class="partner-card" data-aos="fade-up" data-aos-delay="500">
+          <div class="partner-logo">
+            <img src="assets/partners/jang-su.png" alt="Jang Su" loading="lazy">
+          </div>
+          <h4>Jang Su</h4>
+        </div>
+
+        <div class="partner-card" data-aos="fade-up" data-aos-delay="550">
+          <div class="partner-logo">
+            <img src="assets/partners/rada.png" alt="Рада" loading="lazy">
+          </div>
+          <h4>Рада</h4>
+        </div>
+
+        <div class="partner-card" data-aos="fade-up" data-aos-delay="600">
+          <div class="partner-logo">
+            <img src="assets/partners/vegan.png" alt="Просто вегануться" loading="lazy">
+          </div>
+          <h4>Просто вегануться</h4>
+        </div>
+
+        <div class="partner-card" data-aos="fade-up" data-aos-delay="650">
+          <div class="partner-logo">
+            <img src="assets/partners/garage-gym.png" alt="Garage Gym" loading="lazy">
+          </div>
+          <h4>Garage Gym</h4>
+        </div>
+
+        <div class="partner-card" data-aos="fade-up" data-aos-delay="700">
+          <div class="partner-logo">
+            <img src="assets/partners/zhizn-mart.png" alt="Жизньмарт" loading="lazy">
+          </div>
+          <h4>Жизньмарт</h4>
+        </div>
+
+        <div class="partner-card" data-aos="fade-up" data-aos-delay="750">
+          <div class="partner-logo">
+            <img src="assets/partners/lo-vegano.png" alt="Lo Vegano" loading="lazy">
+          </div>
+          <h4>Lo Vegano</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ГДЕ КУПИТЬ ==================== -->
+  <section class="where-buy" id="where-buy">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Точки продаж</span>
+        <h2 class="section-title">Где купить <span class="gradient-text">ReLive?</span></h2>
+        <p class="section-subtitle">Локации в Екатеринбурге, где можно приобрести живую комбучу ReLive</p>
+      </div>
+
+      <div class="map-wrapper">
+        <div class="map-container" id="map"></div>
+
+        <div class="locations-sidebar" id="locationsSidebar">
+          <h3 class="locations-title">Точки продаж</h3>
+
+          <div class="location-card" data-index="0">
+            <div class="location-logo">
+              <img src="assets/ReLive (2).png" alt="ReLive" loading="lazy">
+            </div>
+            <div class="location-info">
+              <h4>Производство ReLive</h4>
+              <p>ул. 8 Марта, д. 203, Креативный кластер «Хлебозавод №6»</p>
+              <span class="location-tag location-tag-production">Производство</span>
+            </div>
+          </div>
+
+          <div class="location-card" data-index="1">
+            <div class="location-logo">
+              <img src="assets/partners/est_pit.png" alt="Бар Опыт" loading="lazy">
+            </div>
+            <div class="location-info">
+              <h4>Бар Опыт</h4>
+              <p>ул. Первомайская, 11В</p>
+              <span class="location-tag">Бар</span>
+            </div>
+          </div>
+
+          <div class="location-card" data-index="2">
+            <div class="location-logo">
+              <img src="assets/partners/vechno_molodoi.png" alt="Бар «Вечно Молодой»" loading="lazy">
+            </div>
+            <div class="location-info">
+              <h4>Бар «Вечно Молодой»</h4>
+              <p>ул. Добролюбова, 4</p>
+              <span class="location-tag">Бар</span>
+            </div>
+          </div>
+
+          <div class="location-card" data-index="3">
+            <div class="location-logo">
+              <img src="assets/partners/level_up.png" alt="Скалодром Level Up" loading="lazy">
+            </div>
+            <div class="location-info">
+              <h4>Скалодром «Level Up»</h4>
+              <p>ул. Начдива Онуфриева, 47</p>
+              <span class="location-tag">Скалодром</span>
+            </div>
+          </div>
+
+          <div class="location-card" data-index="4">
+            <div class="location-logo">
+              <img src="assets/partners/chisto_s_kaifom.png" alt="Ниндзя зал «Чисто с Кайфом»" loading="lazy">
+            </div>
+            <div class="location-info">
+              <h4>Ниндзя зал «Чисто с Кайфом»</h4>
+              <p>ул. 8 Марта, 203</p>
+              <span class="location-tag">Зал</span>
+            </div>
+          </div>
+
+          <div class="location-card" data-index="5">
+            <div class="location-logo">
+              <img src="assets/partners/SUNKALPA.png" alt="Студия горячей йоги Sunkalpa" loading="lazy">
+            </div>
+            <div class="location-info">
+              <h4>Студия горячей йоги «Sunkalpa»</h4>
+              <p>ул. Радищева, 6А</p>
+              <span class="location-tag">Йога</span>
+            </div>
+          </div>
+
+          <div class="location-card" data-index="6">
+            <div class="location-logo">
+              <img src="assets/partners/SUNKALPA.png" alt="Студия горячей йоги Sunkalpa" loading="lazy">
+            </div>
+            <div class="location-info">
+              <h4>Студия горячей йоги «Sunkalpa»</h4>
+              <p>ул. Радищева, 18</p>
+              <span class="location-tag">Йога</span>
+            </div>
+          </div>
+
+          <div class="location-card" data-index="7">
+            <div class="location-logo">
+              <img src="assets/partners/djadina_govyadina.png" alt="Ресторан «Жадина Говядина»" loading="lazy">
+            </div>
+            <div class="location-info">
+              <h4>Ресторан «Жадина Говядина»</h4>
+              <p>ул. Кировградская, 28</p>
+              <span class="location-tag">Ресторан</span>
+            </div>
+          </div>
+
+          <div class="location-card" data-index="8">
+            <div class="location-logo">
+              <img src="assets/partners/gorodlane.png" alt="Бистро «Горожане»" loading="lazy">
+            </div>
+            <div class="location-info">
+              <h4>Бистро «Горожане»</h4>
+              <p>ул. Добролюбова, 6</p>
+              <span class="location-tag">Бистро</span>
+            </div>
+          </div>
+
+          <div class="location-card" data-index="9">
+            <div class="location-logo">
+              <img src="assets/partners/clear-barn.png" alt="Clear Barn" loading="lazy">
+            </div>
+            <div class="location-info">
+              <h4>Clear Barn</h4>
+              <p>ул. Бориса Ельцина, 3</p>
+              <span class="location-tag">Бар</span>
+            </div>
+          </div>
+
+          <div class="location-card" data-index="10">
+            <div class="location-logo">
+              <img src="assets/partners/kray-sveta.png" alt="Край Света" loading="lazy">
+            </div>
+            <div class="location-info">
+              <h4>Край Света</h4>
+              <p>ул. Вайнера, 9</p>
+              <span class="location-tag">Ресторан</span>
+            </div>
+          </div>
+
+          <div class="location-card" data-index="11">
+            <div class="location-logo">
+              <img src="assets/partners/french-baker.png" alt="Французский пекарь" loading="lazy">
+            </div>
+            <div class="location-info">
+              <h4>Французский пекарь</h4>
+              <p>ул. Ленина, 24/8</p>
+              <span class="location-tag">Пекарня</span>
+            </div>
+          </div>
+
+          <div class="location-card" data-index="12">
+            <div class="location-logo">
+              <img src="assets/partners/jang-su.png" alt="Jang Su" loading="lazy">
+            </div>
+            <div class="location-info">
+              <h4>Jang Su</h4>
+              <p>ул. Хохрякова, 42</p>
+              <span class="location-tag">Ресторан</span>
+            </div>
+          </div>
+
+          <div class="location-card" data-index="13">
+            <div class="location-logo">
+              <img src="assets/partners/rada.png" alt="Рада" loading="lazy">
+            </div>
+            <div class="location-info">
+              <h4>Рада</h4>
+              <p>ул. 8 Марта, 8Д</p>
+              <span class="location-tag">Ресторан</span>
+            </div>
+          </div>
+
+          <div class="location-card" data-index="14">
+            <div class="location-logo">
+              <img src="assets/partners/vegan.png" alt="Просто вегануться" loading="lazy">
+            </div>
+            <div class="location-info">
+              <h4>Просто вегануться</h4>
+              <p>ул. Малышева, 71</p>
+              <span class="location-tag">Магазин</span>
+            </div>
+          </div>
+
+          <div class="location-card" data-index="15">
+            <div class="location-logo">
+              <img src="assets/partners/garage-gym.png" alt="Garage Gym" loading="lazy">
+            </div>
+            <div class="location-info">
+              <h4>Garage Gym</h4>
+              <p>ул. Первомайская, 77</p>
+              <span class="location-tag">Фитнес</span>
+            </div>
+          </div>
+
+          <div class="location-card" data-index="16">
+            <div class="location-logo">
+              <img src="assets/partners/zhizn-mart.png" alt="Жизньмарт" loading="lazy">
+            </div>
+            <div class="location-info">
+              <h4>Жизньмарт</h4>
+              <p>Сеть магазинов Екатеринбурга</p>
+              <span class="location-tag">Сеть магазинов</span>
+            </div>
+          </div>
+
+          <div class="location-card" data-index="17">
+            <div class="location-logo">
+              <img src="assets/partners/lo-vegano.png" alt="Lo Vegano" loading="lazy">
+            </div>
+            <div class="location-info">
+              <h4>Lo Vegano</h4>
+              <p>ул. Розы Люксембург, 14</p>
+              <span class="location-tag">Магазин</span>
+            </div>
+          </div>
+        </div><!-- /.locations-sidebar -->
+      </div><!-- /.map-wrapper -->
+    </div>
+  </section>
+
+  <!-- ==================== МОДАЛКА ТОВАРА ==================== -->
+  <div class="modal product-modal" id="productModal">
+    <div class="modal-overlay" onclick="closeProductModal()"></div>
+    <div class="modal-content product-modal-content">
+      <button class="modal-close" onclick="closeProductModal()">&times;</button>
+      <div class="product-detail-grid">
+        <div class="product-detail-image" id="pModalImage"></div>
+        <div class="product-detail-info">
+          <div class="product-detail-header">
+            <span class="section-badge" id="pModalCategory">Категория</span>
+            <h2 id="pModalTitle">Название товара</h2>
+            <div class="product-price-large" id="pModalPrice">0 ₽</div>
+          </div>
+          <div class="product-detail-body">
+            <p id="pModalDesc">Описание...</p>
+            <div class="product-specs">
+              <div class="spec-item">
+                <strong>Объем:</strong>
+                <span id="pModalVolume">500 мл</span>
+              </div>
+              <div class="spec-item">
+                <strong>Состав:</strong>
+                <span id="pModalIngredients">Чай, вода, культура...</span>
+              </div>
+              <div class="spec-item">
+                <strong>КБЖУ (на 100мл):</strong>
+                <span>24 ккал</span>
+              </div>
+            </div>
+          </div>
+          <div class="product-detail-actions">
+            <div class="quantity-selector">
+              <button onclick="changeModalQty(-1)" type="button">−</button>
+              <input type="number" id="pModalQty" value="1" min="1" readonly>
+              <button onclick="changeModalQty(1)" type="button">+</button>
+            </div>
+            <button class="btn btn-primary btn-lg" id="pModalAddBtn">
+              Добавить в корзину
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== МОДАЛКА КОРЗИНЫ ==================== -->
+  <div class="modal cart-modal" id="cartModal">
+    <div class="modal-overlay" onclick="closeCartModal()"></div>
+    <div class="modal-content cart-modal-content">
+      <button class="modal-close" onclick="closeCartModal()">&times;</button>
+      <h2 style="margin-bottom: 1.5rem;">Корзина</h2>
+      <div class="cart-items-list" id="cartItemsList"></div>
+
+      <!-- Форма для заказа -->
+      <div id="cartForm" style="display: none; margin-bottom: 1.5rem; padding-top: 1.5rem; border-top: 2px solid var(--color-moss);">
+        <h3 style="margin-bottom: 1rem; font-size: 1.2rem;">Данные для заказа</h3>
+        <div class="form-group" style="margin-bottom: 1rem;">
+          <input type="text" id="cartName" placeholder="Ваше имя *" required style="width: 100%; padding: 0.8rem 1rem; border: 2px solid var(--color-moss); border-radius: var(--radius-md);">
+        </div>
+        <div class="form-group" style="margin-bottom: 1rem;">
+          <input type="tel" id="cartPhone" placeholder="Телефон *" required style="width: 100%; padding: 0.8rem 1rem; border: 2px solid var(--color-moss); border-radius: var(--radius-md);">
+        </div>
+        <div class="form-group" style="margin-bottom: 1rem;">
+          <input type="email" id="cartEmail" placeholder="Email" style="width: 100%; padding: 0.8rem 1rem; border: 2px solid var(--color-moss); border-radius: var(--radius-md);">
+        </div>
+        <div class="form-group" style="margin-bottom: 1rem;">
+          <select id="cartType" required style="width: 100%; padding: 0.8rem 1rem; border: 2px solid var(--color-moss); border-radius: var(--radius-md); background: var(--color-white);">
+            <option value="">Тип закупки *</option>
+            <option value="retail">Розница</option>
+            <option value="wholesale">Опт</option>
+          </select>
+        </div>
+        <div class="form-group" style="margin-bottom: 0;">
+          <textarea id="cartMessage" placeholder="Комментарий к заказу (необязательно)" rows="2" style="width: 100%; padding: 0.8rem 1rem; border: 2px solid var(--color-moss); border-radius: var(--radius-md); resize: vertical;"></textarea>
+        </div>
+      </div>
+
+      <div class="cart-footer">
+        <div class="cart-total-row">
+          <span>Итого:</span>
+          <span class="cart-total-price" id="cartTotalPrice">0 ₽</span>
+        </div>
+        <button class="btn btn-primary btn-lg btn-full" id="checkoutBtn" onclick="checkout()">
+          Оформить заказ
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== НАША ИСТОРИЯ ==================== -->
+  <section class="our-story" id="our-story">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-badge">История бренда</span>
+      <h2 class="section-title">Наша <span class="gradient-text">история</span></h2>
+      <p class="section-subtitle">
+        Relive ex Live brew — это не просто напиток, это искусство в каждом нюансе и самом вкусе
+      </p>
+    </div>
+
+    <div class="story-mission" data-aos="fade-up">
+      <h3>Наша миссия</h3>
+      <p>
+        Сделать так, чтобы комбучу узнали, полюбили и открыли для себя множество людей
+        в качестве полезной натуральной альтернативы безалкогольным напиткам.
+      </p>
+      <p>
+        Мы стремимся, чтобы каждый открыл для себя уникальные свойства живой комбучи
+        и наслаждался её пользой для здоровья!
+      </p>
+    </div>
+
+    <div class="timeline">
+
+      <div class="timeline-item" data-aos="fade-up">
+        <div class="timeline-content">
+          <div class="timeline-year">2013–2015</div>
+          <h4>Начало пути — чайная культура и мастерство</h4>
+          <p>
+            Иван Тюленев — основатель брендов и производства Уральской комбучи —
+            начал свой путь в мир чайной культуры в 2013 году. Увлечение традициями
+            китайской чайной церемонии привело его к обучению в школе чайного искусства «ЧА-И».
+          </p>
+          <p>
+            Здесь он изучал не только историю и философию чая, но и практические аспекты:
+            методы заваривания, подачи и взаимодействия с напитком.
+          </p>
+          <p>
+            Этот период стал фундаментом будущей философии брендов LIVE BREW и ReLive —
+            внимательного отношения к продукту, уважения к сырью и стремления к подлинному вкусу.
+          </p>
+        </div>
+
+        <div class="timeline-image" id="story-box-2013-2015">
+          <img
+            id="story-img-2013-2015"
+            src="assets/history/photo_1_2026-04-29_07-21-06.jpg"
+            alt="Начало пути — чайная культура и мастерство"
+          >
+        </div>
+      </div>
+
+      <div class="timeline-item" data-aos="fade-up">
+        <div class="timeline-content">
+          <div class="timeline-year">2015–2016</div>
+          <h4>Первые шаги в чайном бизнесе</h4>
+          <p>
+            В 2015 году Иван вместе с единомышленником Алексеем открывает первый
+            чайный бар на Урале — SAMOVAR TEA-BAR.
+          </p>
+          <p>
+            Именно здесь формируется идеология будущего продукта: создание живых,
+            натуральных напитков. В этот же период появляется производственная
+            компания «Вкус от природы», которая существует по сей день
+            и является основой производства Уральской комбучи.
+          </p>
+          <p>
+            В чайном баре Иван проводил большую часть времени, организуя чайные церемонии
+            и погружая гостей в культуру чая. Параллельно шли эксперименты: холодные чаи
+            по технологии cold brew, авторские сочетания с травами, цветами и специями.
+          </p>
+          <p>
+            Этот опыт стал ключевым этапом в формировании вкусов будущей комбучи.
+          </p>
+        </div>
+
+        <div class="timeline-image" id="story-box-2015-2016">
+          <img
+            id="story-img-2015-2016"
+            src="assets/history/photo_2_2026-04-29_07-21-06.jpg"
+            alt="Первые шаги в чайном бизнесе"
+          >
+        </div>
+      </div>
+
+      <div class="timeline-item" data-aos="fade-up">
+        <div class="timeline-content">
+          <div class="timeline-year">2016</div>
+          <h4>Рождение комбучи LIVE BREW</h4>
+          <p>
+            Летом 2016 года команда открывает для себя комбучу. Глубокое изучение её истории,
+            биохимии и органолептики вдохновляет на создание первых образцов LIVE BREW.
+          </p>
+          <p>
+            <strong>7 августа 2016 года</strong> — дата, ставшая точкой отсчёта бренда —
+            уральская комбуча впервые представлена на городском фестивале еды «Гастроном».
+            Весь объём был распродан за считанные часы, получив яркий отклик гостей.
+          </p>
+          <p>
+            Так родилась концепция «Живого чая» — напитка, в котором вкус, аромат и цвет
+            формируются естественным путём брожения чайного гриба в сочетании с ягодами,
+            фруктами, травами и специями.
+          </p>
+        </div>
+
+        <div class="timeline-image" id="story-box-2016">
+          <img
+            id="story-img-2016"
+            src="assets/history/photo_3_2026-04-29_07-21-06.jpg"
+            alt="Рождение комбучи LIVE BREW"
+          >
+        </div>
+      </div>
+
+      <div class="timeline-item" data-aos="fade-up">
+        <div class="timeline-content">
+          <div class="timeline-year">2017</div>
+          <h4>Первое производство</h4>
+          <p>
+            В 2017 году регистрируется бренд LIVE BREW и запускается первое производство
+            площадью около 20 м².
+          </p>
+          <p>
+            В этом компактном пространстве происходили все процессы — от ферментации
+            до розлива. Ассортимент насчитывал 4–5 вкусов.
+          </p>
+          <p>
+            Именно в этот период начинаются первые поставки в кофейни, магазины здорового питания
+            и гастрономические проекты Екатеринбурга.
+          </p>
+        </div>
+
+        <div class="timeline-image" id="story-box-2017">
+          <img
+            id="story-img-2017"
+            src="assets/history/photo_4_2026-04-29_07-21-06.jpg"
+            alt="Первое производство LIVE BREW"
+          >
+        </div>
+      </div>
+
+      <div class="timeline-item" data-aos="fade-up">
+        <div class="timeline-content">
+          <div class="timeline-year">2018–2020</div>
+          <h4>Рост и поиск вкусов</h4>
+          <p>
+            Производство постепенно расширяется, а ассортимент увеличивается до 12 вкусов.
+            Некоторые сочетания рождались интуитивно — порой буквально во сне у основателя компании.
+          </p>
+          <p>
+            Одним из таких примеров стало сочетание жасмина, груши и винограда,
+            которое впоследствии стало одним из узнаваемых вкусов особой серии комбучи-брюта.
+          </p>
+        </div>
+
+        <div class="timeline-image" id="story-box-2018-2020">
+          <img
+            id="story-img-2018-2020"
+            src="assets/history/photo_5_2026-04-29_07-21-06.jpg"
+            alt="Рост и поиск вкусов"
+          >
+        </div>
+      </div>
+
+      <div class="timeline-item" data-aos="fade-up">
+        <div class="timeline-content">
+          <div class="timeline-year">2020–2022</div>
+          <h4>Систематизация и развитие</h4>
+          <p>
+            Компания выходит на новый этап: расширяются производственные площади,
+            совершенствуются технологии и рецептуры.
+          </p>
+          <p>
+            Ассортимент достигает 23 вкусов, а география поставок охватывает всю страну —
+            от Омска до Калининграда.
+          </p>
+          <p>
+            Появляются сезонные позиции и комбуча-брюты, созданные методом естественной выдержки
+            в бутылке. Параллельно команда системно передаёт знания и философию бренда новым сотрудникам.
+          </p>
+        </div>
+
+        <div class="timeline-image" id="story-box-2020-2022">
+          <img
+            id="story-img-2020-2022"
+            src="assets/history/photo_6_2026-04-29_07-21-06.jpg"
+            alt="Систематизация и развитие"
+          >
+        </div>
+      </div>
+
+      <div class="timeline-item" data-aos="fade-up">
+        <div class="timeline-content">
+          <div class="timeline-year">2022–2024</div>
+          <h4>Масштабирование и вызовы</h4>
+          <p>
+            Бренд активно наращивает объёмы, внедряя новые технологии и стандартизируя процессы.
+          </p>
+          <p>
+            Одной из ключевых задач становится увеличение сроков годности
+            при сохранении натуральности и качества продукта.
+          </p>
+          <p>
+            В 2024 году компания сталкивается с существенными изменениями в структуре управления.
+            При этом основатель и главный идеолог бренда, Иван Тюленев, сохраняет ключевую роль,
+            обеспечивая преемственность философии, подхода к продукту и стабильное качество.
+          </p>
+        </div>
+
+        <div class="timeline-image" id="story-box-2022-2024">
+          <img
+            id="story-img-2022-2024"
+            src="assets/history/photo_7_2026-04-29_07-21-06.jpg"
+            alt="Масштабирование и вызовы"
+          >
+        </div>
+      </div>
+
+      <div class="timeline-item" data-aos="fade-up">
+        <div class="timeline-content">
+          <div class="timeline-year">2025</div>
+          <h4>Новый этап и рождение ReLive</h4>
+          <p>
+            В 2025 году компания проходит масштабное технологическое обновление
+            и переезжает на новую производственную площадку, кратно увеличивая мощности.
+          </p>
+          <p>Происходит стратегическое разделение брендов:</p>
+          <p>
+            ReLive становится основным брендом для линейки до 500 мл,
+            а LIVE BREW — флагманом премиальной выдержанной комбучи,
+            лимитированных серий и коллабораций.
+          </p>
+          <p>
+            Этот шаг позволяет точнее работать с продуктом и аудиторией,
+            сохраняя глубину и характер каждого направления.
+          </p>
+        </div>
+
+        <div class="timeline-image" id="story-box-2025">
+          <img
+            id="story-img-2025"
+            src="assets/history/photo_8_2026-04-29_07-21-06.jpg"
+            alt="Новый этап и рождение ReLive"
+          >
+        </div>
+      </div>
+
+      <div class="timeline-item timeline-item-current" data-aos="fade-up">
+        <div class="timeline-content">
+          <div class="timeline-year">2026</div>
+          <h4>Новая волна развития</h4>
+          <p>
+            Компания продолжает модернизацию производства, внедряя элементы автоматизации
+            и улучшая рецептуры.
+          </p>
+          <p>
+            Ведётся разработка функциональных и спортивных линеек,
+            а также запуск поточного производства комбуча-брюта.
+          </p>
+          <p>
+            Основатели остаются верны идеологии «Живого чая» — развивая бренды LIVE BREW
+            и ReLive без компромиссов, сохраняя всё лучшее, что было создано за годы пути.
+          </p>
+        </div>
+
+        <div class="timeline-image" id="story-box-2026">
+          <img
+            id="story-img-2026"
+            src="assets/history/photo_9_2026-04-29_07-21-06.jpg"
+            alt="Новая волна развития"
+          >
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <!-- ==================== КОНТАКТЫ ==================== -->
+  <section class="contacts" id="contacts">
+    <div class="container">
+      <div class="contacts-grid">
+        <div class="contacts-info" data-aos="fade-right">
+          <span class="section-badge">Контакты</span>
+          <h2 class="section-title">Свяжитесь <span class="gradient-text">с нами</span></h2>
+          <div class="contact-items">
+            <a href="mailto:opt@livebrewtea.ru" class="contact-item">
+              <span class="contact-icon">
+                <img src="assets/icon-block-cart.svg" alt="Оптовые закупки" class="contact-icon-img">
+              </span>
+              <div>
+                <strong>Оптовые закупки</strong>
+                <span>opt@livebrewtea.ru</span>
+              </div>
+            </a>
+
+            <a href="mailto:4partner@livebrewtea.ru" class="contact-item">
+              <span class="contact-icon">
+                <img src="assets/icon-block-handshake.svg" alt="Сотрудничество" class="contact-icon-img">
+              </span>
+              <div>
+                <strong>Предложения о сотрудничестве</strong>
+                <span>4partner@livebrewtea.ru</span>
+              </div>
+            </a>
+
+            <div class="contact-item">
+              <span class="contact-icon">
+                <img src="assets/icon-block-factory.svg" alt="Производство" class="contact-icon-img">
+              </span>
+              <div>
+                <strong>Адрес производства</strong>
+                <span>г. Екатеринбург, ул. 8 Марта д. 203, Креативный кластер «Хлебозавод №6»</span>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-icon">
+                <img src="assets/icon-block-building.svg" alt="Юр. адрес" class="contact-icon-img">
+              </span>
+              <div>
+                <strong>Юридический адрес</strong>
+                <span>г. Екатеринбург, ул. Куйбышева 10-105</span>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-icon">
+                <img src="assets/icon-block-document.svg" alt="Реквизиты" class="contact-icon-img">
+              </span>
+              <div>
+                <strong>Реквизиты</strong>
+                <span>ООО «Вкус от природы» ИНН 6671456280</span>
+              </div>
+            </div>
+
+            <a href="https://t.me/relivebrewekb" target="_blank" class="contact-item">
+              <span class="contact-icon">
+                <img src="assets/icon-block-telegram.svg" alt="Telegram" class="contact-icon-img">
+              </span>
+              <div>
+                <strong>Telegram</strong>
+                <span>@relivebrewekb</span>
+              </div>
+            </a>
+
+            
+            <a href="" target="_blank" class="contact-item">
+              <span class="contact-icon">
+                <img src="assets/icon-block-max.svg" alt="MAX" class="contact-icon-img">
+              </span>
+              <div>
+                <strong>MAX</strong>
+                <span>+79911988837</span>
+              </div>
+            </a>
+          </div>
+
+          <div class="social-links">
+            <a href="https://t.me/relivekombucha" target="_blank" class="social-link" aria-label="Telegram">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+              </svg>
+            </a>
+            <a href="" target="_blank" class="social-link" aria-label="MAX">
+              <img src="assets/icon-social-max.svg" alt="MAX" class="social-icon-img">
+            </a>
+            <a href="https://instagram.com/relivekombucha" target="_blank" class="social-link" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="contacts-form" data-aos="fade-left">
+          <form id="contactForm">
+            <h3>Напишите нам</h3>
+            <div class="form-group">
+              <input type="text" name="name" placeholder="Ваше имя" required>
+            </div>
+            <div class="form-group">
+              <input type="tel" name="phone" placeholder="Телефон" required>
+            </div>
+            <div class="form-group">
+              <input type="email" name="email" placeholder="Email" required>
+            </div>
+            <div class="form-group">
+              <select name="subject" required>
+                <option value="">Тема обращения</option>
+                <option value="partnership">Стать партнёром</option>
+                <option value="wholesale">Оптовые закупки</option>
+                <option value="feedback">Отзыв о продукции</option>
+                <option value="cooperation">Сотрудничество</option>
+                <option value="other">Другое</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <textarea name="message" placeholder="Сообщение" rows="4" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-lg btn-full">
+              Отправить
+              <span class="btn-arrow">→</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ФУТЕР ==================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo footer-logo">
+            <span class="logo-re">Re</span><span class="logo-live">Live</span>
+          </a>
+          <p>Живая комбуча из Екатеринбурга. Натуральный ферментированный напиток с живыми пробиотиками.</p>
+        </div>
+
+        <div class="footer-links">
+          <h4>Навигация</h4>
+          <ul>
+            <li><a href="#products">Купить</a></li>
+            <li><a href="#about-kombucha">О комбуче</a></li>
+            <li><a href="#partners">Партнёры</a></li>
+            <li><a href="#where-buy">Где купить</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4>Компания</h4>
+          <ul>
+            <li><a href="#our-story">Наша история</a></li>
+            <li><a href="#contacts">Контакты</a></li>
+            <li><a href="#" onclick="openModal('privacy')">Политика конфиденциальности</a></li>
+            <li><a href="#" onclick="openModal('terms')">Политика обработки данных</a></li>
+            <li><a href="#" onclick="openModal('certificates')">Наши сертификаты</a></li>
+            <li><a href="#" onclick="openModal('FAQ')">FAQ — Часто задаваемые вопросы </a></li>
+            <li><a href="#" onclick="openModal('mifs')">Разрушение мифов</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4>Контакты</h4>
+          <ul>
+            <li>
+              <img src="assets/icon-footer-mail.svg" alt="" class="footer-icon">
+              kombucha@livebrewtea.ru
+            </li>
+            <li>
+              <img src="assets/icon-footer-mail.svg" alt="" class="footer-icon">
+              opt@livebrewtea.ru
+            </li>
+            <li>
+              <img src="assets/icon-footer-location.svg" alt="" class="footer-icon">
+              Екатеринбург, ул. 8 Марта 203, Хлебозавод №6
+            </li>
+            <li>
+              <img src="assets/icon-footer-factory.svg" alt="" class="footer-icon">
+              ИНН 6671456280
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 ReLive Kombucha. ООО «Вкус от природы»</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== МАСКОТ SCOBY ==================== -->
+  <div class="mascot" id="mascot">
+    <div class="mascot-speech" id="mascotSpeech">Привет! Я SCOBY! </div>
+    <div class="mascot-body" id="mascotBody"></div>
+  </div>
+
+  <!-- ==================== SCROLL TO TOP ==================== -->
+  <button class="scroll-top" id="scrollTop" aria-label="Наверх">
+    <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M12 19V5M5 12l7-7 7 7"/>
+    </svg>
+  </button>
+
+  <!-- ==================== УНИВЕРСАЛЬНАЯ МОДАЛКА ==================== -->
+  <div class="modal" id="modal">
+    <div class="modal-overlay" onclick="closeModal()"></div>
+    <div class="modal-content">
+      <button class="modal-close" onclick="closeModal()">&times;</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
