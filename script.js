@@ -1161,7 +1161,7 @@ const PRODUCTS_DB = [
     price: 250,
     desc: 'Изысканный улун в сочетании со сладкой клубникой и пряным базиликом.',
     ingredients: 'Вода, сахар, чай улун, клубника, базилик свежий, культура чайного гриба.',
-    image: 'assets/products/Oolong island.png',
+    image: 'assets/products/Oolong Island.png',
     category: 'Berries & Flowers',
     volume: '500 мл'
   },
@@ -1171,7 +1171,7 @@ const PRODUCTS_DB = [
     price: 250,
     desc: 'Насыщенный вкус вишни с цветочными нотками гибискуса и мягкостью ройбуша.',
     ingredients: 'Вода, сахар, ройбуш, вишня, гибискус, культура чайного гриба.',
-    image: 'assets/products/Lady In Red.png',
+    image: 'assets/products/Lady in red.png',
     category: 'Berries & Flowers',
     volume: '500 мл'
   },
@@ -1181,7 +1181,7 @@ const PRODUCTS_DB = [
     price: 250,
     desc: 'Нежная лаванда, сочная ежевика и синий анчан создают уникальный вкус.',
     ingredients: 'Вода, сахар, чай черный, лаванда, ежевика, анчан, культура чайного гриба.',
-    image: 'assets/products/Fall In Lavender.png',
+    image: 'assets/products/Fall in lavender.png',
     category: 'Berries & Flowers',
     volume: '500 мл'
   },
@@ -1231,7 +1231,7 @@ const PRODUCTS_DB = [
     price: 250,
     desc: 'Расслабляющая комбуча на ГАБА-улуне, богатом гамма-аминомасляной кислотой.',
     ingredients: 'Вода, сахар, чай ГАБА-улун, культура чайного гриба.',
-    image: 'assets/products/Big gaba boom.png',
+    image: 'assets/products/Big GaBa Boom.png',
     category: 'Speciality & Pure',
     volume: '500 мл'
   },
@@ -1251,7 +1251,7 @@ const PRODUCTS_DB = [
     price: 250,
     desc: 'Острый имбирный удар на чёрном чае — разгоняет и бодрит.',
     ingredients: 'Вода, сахар, чай черный, имбирь, культура чайного гриба.',
-    image: 'assets/products/Ginger hype.png',
+    image: 'assets/products/Ginger Hype.png',
     category: 'Spicy & Hot',
     volume: '500 мл'
   },
@@ -1281,7 +1281,7 @@ const PRODUCTS_DB = [
     price: 250,
     desc: 'Комбуча на ГАБА-улуне с сухим охмелением — пивные нотки без алкоголя.',
     ingredients: 'Вода, сахар, чай ГАБА-улун, хмель, культура чайного гриба.',
-    image: 'assets/products/Hop On.png',
+    image: 'assets/products/Hop on.png',
     category: 'Speciality Dry Hop',
     volume: '500 мл'
   },
